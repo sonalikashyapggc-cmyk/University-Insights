@@ -1,0 +1,16 @@
+# Power BI temporary/cache files
+*.tmp
+*.bak
+*.backup
+~$*.pbix
+
+# Windows/macOS system files
+Thumbs.db
+.DS_Store
+
+# Editor files
+.vscode/
+.idea/
+
+# Logs
+*.log
