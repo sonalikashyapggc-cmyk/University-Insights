@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # University Data Report - Power BI Dashboard
 
 ## Overview
@@ -51,3 +52,6 @@ Add your name and profile link here.
 
 ## License
 This project is licensed under the MIT License.
+=======
+# University-Insights
+>>>>>>> 790f64a924c116b2ab73a3d7b61429b28a8c96c1
